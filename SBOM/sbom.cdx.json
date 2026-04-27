@@ -1,0 +1,398 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.nico.schottelius.org/software/gpm/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LicenseRef-OFSFDL"
+          }
+        }
+      ],
+      "name": "gpm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gpm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.20.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2e16f7ad1f579fb09729ed3b69c1efb367fb5d1c94de986bd9228d9db9e19fb6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7a723b0265c208a3ce49bd14c3cf119af75542f7c926c3490c5b3b9f35adbcf6"
+        }
+      ],
+      "purl": "pkg:rpm/gpm@1.20.7-1",
+      "type": "library",
+      "version": "1.20.7-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f011b7dc7afb824e0a017b89b7300514e772853ece7fc4ee640310889411a48d"
+        }
+      ],
+      "name": "gpm-1.20.7.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://anduin.linuxfromscratch.org/BLFS/gpm/gpm-1.20.7.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gpm-1.20.7.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "79a6fd74963287f5a910094d2c1b04ce7b5b99f270129f73af73df209f9a187c"
+        }
+      ],
+      "name": "gpm.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gpm.service"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5bf2f45fdecd173c06ae26ca65d37b458084cda9b7400ccbd2d73d9f45ba2de5"
+        }
+      ],
+      "name": "1.20.7...e82d1a653ca94aa4ed12441424da6ce780b1e530.diff",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/telmich/gpm/compare/1.20.7...e82d1a653ca94aa4ed12441424da6ce780b1e530.diff"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "1.20.7...e82d1a653ca94aa4ed12441424da6ce780b1e530.diff"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cb8d450e4d41b7c728d566afc9b9148cfbbe35fed78561e1816bcb56eab638b3"
+        }
+      ],
+      "name": "gpm-1.20.6-multilib.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.6-multilib.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gpm-1.20.6-multilib.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "182fcfdedeb8fa946b3b1ccefb342ac33e89b7fd77ba7200491266cfc6708f26"
+        }
+      ],
+      "name": "gpm-1.20.1-lib-silent.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.1-lib-silent.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gpm-1.20.1-lib-silent.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2c5e42c81a89921f325cf59049bef56d296679b0317cccb25d4ef79565254980"
+        }
+      ],
+      "name": "gpm-1.20.5-close-fds.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.5-close-fds.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gpm-1.20.5-close-fds.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "94833b15321690d1c25728ab781eeb6f1932d42350519d8320f863513db551f3"
+        }
+      ],
+      "name": "gpm-1.20.1-weak-wgetch.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.1-weak-wgetch.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gpm-1.20.1-weak-wgetch.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "87cc6ca9c2071bece45e85138c4f3d71ef21603560402d92d157f56f1c54f72c"
+        }
+      ],
+      "name": "gpm-1.20.7-rhbz-668480-gpm-types-7-manpage-fixes.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "5"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.7-rhbz-668480-gpm-types-7-manpage-fixes.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gpm-1.20.7-rhbz-668480-gpm-types-7-manpage-fixes.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a27923158dc0b5ea3ca272a701f8cb6d835860fecdc9e2f942de789217a0bb9d"
+        }
+      ],
+      "name": "0001-src-daemon-remove-obvious-use-of-unitialized-data.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "6"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/0001-src-daemon-remove-obvious-use-of-unitialized-data.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-src-daemon-remove-obvious-use-of-unitialized-data.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "694106759d7985b4a587bad7a38e4bd59229f55fe3e0a483386d44317891c774"
+        }
+      ],
+      "name": "0002-src-daemon-reindent-switch-statement-to-avoid-compil.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "7"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/0002-src-daemon-reindent-switch-statement-to-avoid-compil.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0002-src-daemon-reindent-switch-statement-to-avoid-compil.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9cf2cfc68648a32ddddd2aa0c4e883e3eb1ff30db42f792fae45c340d254dadf"
+        }
+      ],
+      "name": "0003-configure-drop-broken-configure-code.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "8"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/0003-configure-drop-broken-configure-code.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0003-configure-drop-broken-configure-code.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.nico.schottelius.org/software/gpm/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LicenseRef-OFSFDL"
+          }
+        }
+      ],
+      "name": "gpm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gpm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.20.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2e16f7ad1f579fb09729ed3b69c1efb367fb5d1c94de986bd9228d9db9e19fb6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7a723b0265c208a3ce49bd14c3cf119af75542f7c926c3490c5b3b9f35adbcf6"
+        }
+      ],
+      "purl": "pkg:rpm/gpm@1.20.7-1",
+      "type": "library",
+      "version": "1.20.7-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

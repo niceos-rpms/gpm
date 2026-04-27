@@ -1,0 +1,162 @@
+{
+  "counts": {
+    "patches": 9,
+    "sources": 2,
+    "total": 11
+  },
+  "items": [
+    {
+      "dst_name": "gpm-1.20.7.tar.bz2",
+      "gost12": "f6f36aa967fa2b2b0951b7bdf0d26702d5a59db9c9c86db493494ca12566c8db",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gpm-1.20.7.tar.bz2",
+      "remote_url": "https://anduin.linuxfromscratch.org/BLFS/gpm/gpm-1.20.7.tar.bz2",
+      "sha256": "f011b7dc7afb824e0a017b89b7300514e772853ece7fc4ee640310889411a48d",
+      "size": 833393,
+      "token": "https://anduin.linuxfromscratch.org/BLFS/gpm/gpm-1.20.7.tar.bz2",
+      "wanted": "gpm-1.20.7.tar.bz2"
+    },
+    {
+      "dst_name": "gpm.service",
+      "gost12": "27028b856de585b827be2ef9587dd6d0f72a210c6d838849f3199d7aea95a4db",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "gpm.service",
+      "remote_url": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm.service",
+      "sha256": "79a6fd74963287f5a910094d2c1b04ce7b5b99f270129f73af73df209f9a187c",
+      "size": 1012,
+      "token": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm.service",
+      "wanted": "gpm.service"
+    },
+    {
+      "dst_name": "1.20.7...e82d1a653ca94aa4ed12441424da6ce780b1e530.diff",
+      "gost12": "76bc96eb31ed4dfe971437041cc7d732bfe04e0e0b845e9323fbe4958f860fe6",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "1.20.7...e82d1a653ca94aa4ed12441424da6ce780b1e530.diff",
+      "remote_url": "https://github.com/telmich/gpm/compare/1.20.7...e82d1a653ca94aa4ed12441424da6ce780b1e530.diff",
+      "sha256": "5bf2f45fdecd173c06ae26ca65d37b458084cda9b7400ccbd2d73d9f45ba2de5",
+      "size": 19022,
+      "token": "https://github.com/telmich/gpm/compare/1.20.7...e82d1a653ca94aa4ed12441424da6ce780b1e530.diff",
+      "wanted": "1.20.7...e82d1a653ca94aa4ed12441424da6ce780b1e530.diff"
+    },
+    {
+      "dst_name": "gpm-1.20.6-multilib.patch",
+      "gost12": "ca7bb333ab2814502cbc3483082d0ba4641c6b10f405fc25da441ffe4fecc268",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "gpm-1.20.6-multilib.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.6-multilib.patch",
+      "sha256": "cb8d450e4d41b7c728d566afc9b9148cfbbe35fed78561e1816bcb56eab638b3",
+      "size": 1819,
+      "token": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.6-multilib.patch",
+      "wanted": "gpm-1.20.6-multilib.patch"
+    },
+    {
+      "dst_name": "gpm-1.20.1-lib-silent.patch",
+      "gost12": "aab23b2a103ba4a2e34661b453e2ecc3f19aecd32b64ccd329af124324d69e9a",
+      "index": 2,
+      "kind": "Patch",
+      "pool_path": "gpm-1.20.1-lib-silent.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.1-lib-silent.patch",
+      "sha256": "182fcfdedeb8fa946b3b1ccefb342ac33e89b7fd77ba7200491266cfc6708f26",
+      "size": 521,
+      "token": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.1-lib-silent.patch",
+      "wanted": "gpm-1.20.1-lib-silent.patch"
+    },
+    {
+      "dst_name": "gpm-1.20.5-close-fds.patch",
+      "gost12": "7eb5f158ff867b82c74fa12ba1e6db1e115c7ab3da1c72ef3d8f0d4359fe55dc",
+      "index": 3,
+      "kind": "Patch",
+      "pool_path": "gpm-1.20.5-close-fds.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.5-close-fds.patch",
+      "sha256": "2c5e42c81a89921f325cf59049bef56d296679b0317cccb25d4ef79565254980",
+      "size": 650,
+      "token": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.5-close-fds.patch",
+      "wanted": "gpm-1.20.5-close-fds.patch"
+    },
+    {
+      "dst_name": "gpm-1.20.1-weak-wgetch.patch",
+      "gost12": "639287088446f2008a6d951dd8fc2a1c753aaceebb9fce8a7ec4619fcbfa71a1",
+      "index": 4,
+      "kind": "Patch",
+      "pool_path": "gpm-1.20.1-weak-wgetch.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.1-weak-wgetch.patch",
+      "sha256": "94833b15321690d1c25728ab781eeb6f1932d42350519d8320f863513db551f3",
+      "size": 880,
+      "token": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.1-weak-wgetch.patch",
+      "wanted": "gpm-1.20.1-weak-wgetch.patch"
+    },
+    {
+      "dst_name": "gpm-1.20.7-rhbz-668480-gpm-types-7-manpage-fixes.patch",
+      "gost12": "1edca56a2c4129df26648b4587d3ad909bec2a9f3663a9facf4212ce636fa735",
+      "index": 5,
+      "kind": "Patch",
+      "pool_path": "gpm-1.20.7-rhbz-668480-gpm-types-7-manpage-fixes.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.7-rhbz-668480-gpm-types-7-manpage-fixes.patch",
+      "sha256": "87cc6ca9c2071bece45e85138c4f3d71ef21603560402d92d157f56f1c54f72c",
+      "size": 1577,
+      "token": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/gpm-1.20.7-rhbz-668480-gpm-types-7-manpage-fixes.patch",
+      "wanted": "gpm-1.20.7-rhbz-668480-gpm-types-7-manpage-fixes.patch"
+    },
+    {
+      "dst_name": "0001-src-daemon-remove-obvious-use-of-unitialized-data.patch",
+      "gost12": "7807630ac942a12d546cced08ae2637538067f20046ae83faa408138aa062b25",
+      "index": 6,
+      "kind": "Patch",
+      "pool_path": "0001-src-daemon-remove-obvious-use-of-unitialized-data.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/0001-src-daemon-remove-obvious-use-of-unitialized-data.patch",
+      "sha256": "a27923158dc0b5ea3ca272a701f8cb6d835860fecdc9e2f942de789217a0bb9d",
+      "size": 1285,
+      "token": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/0001-src-daemon-remove-obvious-use-of-unitialized-data.patch",
+      "wanted": "0001-src-daemon-remove-obvious-use-of-unitialized-data.patch"
+    },
+    {
+      "dst_name": "0002-src-daemon-reindent-switch-statement-to-avoid-compil.patch",
+      "gost12": "24b984cf7fa4a83146f0e41f8b0fe00556c50ea1381f9208d05407962738967e",
+      "index": 7,
+      "kind": "Patch",
+      "pool_path": "0002-src-daemon-reindent-switch-statement-to-avoid-compil.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/0002-src-daemon-reindent-switch-statement-to-avoid-compil.patch",
+      "sha256": "694106759d7985b4a587bad7a38e4bd59229f55fe3e0a483386d44317891c774",
+      "size": 7430,
+      "token": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/0002-src-daemon-reindent-switch-statement-to-avoid-compil.patch",
+      "wanted": "0002-src-daemon-reindent-switch-statement-to-avoid-compil.patch"
+    },
+    {
+      "dst_name": "0003-configure-drop-broken-configure-code.patch",
+      "gost12": "446a68892e227cac93c0f8385dcc954abec47fed072ec629cf24c2f2e46eccd3",
+      "index": 8,
+      "kind": "Patch",
+      "pool_path": "0003-configure-drop-broken-configure-code.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/0003-configure-drop-broken-configure-code.patch",
+      "sha256": "9cf2cfc68648a32ddddd2aa0c4e883e3eb1ff30db42f792fae45c340d254dadf",
+      "size": 1166,
+      "token": "https://src.fedoraproject.org/rpms/gpm/raw/rawhide/f/0003-configure-drop-broken-configure-code.patch",
+      "wanted": "0003-configure-drop-broken-configure-code.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gpm",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.20.7-1",
+    "name": "gpm",
+    "release": "1",
+    "version": "1.20.7"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gpm.spec",
+    "gost12": "a04ed335e1e56e2b42e46891d63d278838acc475f503e1f9eade1f22184e0672",
+    "preprocessed_sha256": "9885a1c0b5aea9a3597ddcbce841870df96ba7e067d280046375e5008ca9162a",
+    "sha256": "2e16f7ad1f579fb09729ed3b69c1efb367fb5d1c94de986bd9228d9db9e19fb6"
+  }
+}

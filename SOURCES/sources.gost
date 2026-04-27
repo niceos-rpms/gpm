@@ -1,0 +1,11 @@
+7807630ac942a12d546cced08ae2637538067f20046ae83faa408138aa062b25  0001-src-daemon-remove-obvious-use-of-unitialized-data.patch
+24b984cf7fa4a83146f0e41f8b0fe00556c50ea1381f9208d05407962738967e  0002-src-daemon-reindent-switch-statement-to-avoid-compil.patch
+446a68892e227cac93c0f8385dcc954abec47fed072ec629cf24c2f2e46eccd3  0003-configure-drop-broken-configure-code.patch
+76bc96eb31ed4dfe971437041cc7d732bfe04e0e0b845e9323fbe4958f860fe6  1.20.7...e82d1a653ca94aa4ed12441424da6ce780b1e530.diff
+aab23b2a103ba4a2e34661b453e2ecc3f19aecd32b64ccd329af124324d69e9a  gpm-1.20.1-lib-silent.patch
+639287088446f2008a6d951dd8fc2a1c753aaceebb9fce8a7ec4619fcbfa71a1  gpm-1.20.1-weak-wgetch.patch
+7eb5f158ff867b82c74fa12ba1e6db1e115c7ab3da1c72ef3d8f0d4359fe55dc  gpm-1.20.5-close-fds.patch
+ca7bb333ab2814502cbc3483082d0ba4641c6b10f405fc25da441ffe4fecc268  gpm-1.20.6-multilib.patch
+1edca56a2c4129df26648b4587d3ad909bec2a9f3663a9facf4212ce636fa735  gpm-1.20.7-rhbz-668480-gpm-types-7-manpage-fixes.patch
+f6f36aa967fa2b2b0951b7bdf0d26702d5a59db9c9c86db493494ca12566c8db  gpm-1.20.7.tar.bz2
+27028b856de585b827be2ef9587dd6d0f72a210c6d838849f3199d7aea95a4db  gpm.service
